@@ -1,0 +1,8 @@
+function subscribe(e) {
+  e.preventDefault();
+  const email = e.target.email.value.trim();
+  if (!email) return false;
+  alert(`धन्यवाद! हम जल्द ही अपडेट भेजेंगे: ${email}`);
+  e.target.reset();
+  return false;
+}

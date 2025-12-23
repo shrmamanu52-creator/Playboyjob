@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>MAVERICK — Lifestyle & Culture</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="MAVERICK: स्टाइल, कल्चर और इंटरव्यू—एक बोल्ड लाइफस्टाइल मैगज़ीन।" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <!-- Use your own logo; do not use registered marks without permission -->
+      <div class="logo">M</div>
+      <div class="title">
+        <h1>MAVERICK</h1>
+        <p>Lifestyle & Culture</p>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="#stories">Stories</a>
+      <a href="#style">Style</a>
+      <a href="#culture">Culture</a>
+      <a href="#interviews">Interviews</a>
+      <a href="#subscribe" class="btn">Subscribe</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <h2>बोल्ड बनो। अपनी कहानी खुद लिखो।</h2>
+        <p>स्टाइल, पहचान और विचार—जहाँ क्लासिक मिलती है कंटेम्पररी वाइब से।</p>
+        <a href="#stories" class="cta">Read Stories</a>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero.jpg" alt="Editorial fashion portrait" />
+      </div>
+    </section>
+
+    <section id="stories" class="grid-section">
+      <h3>Featured stories</h3>
+      <div class="grid">
+        <article class="card">
+          <img src="images/story1.jpg" alt="Street style Jaipur" />
+          <div class="card-body">
+            <h4>जयपुर स्ट्रीट स्टाइल: क्लासिक के साथ रंगों का खेल</h4>
+            <p>हेरिटेज और मॉडर्न कट्स—विंटेज जूतियाँ, लिनेन शर्ट्स और हैंडलूम जैकेट्स का मेल।</p>
+            <a href="#" class="link">Read</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/story2.jpg" alt="Minimal watches" />
+          <div class="card-body">
+            <h4>मिनिमल वॉचेज़: कम शब्द, ज्यादा स्टेटमेंट</h4>
+            <p>क्वार्ट्ज बनाम ऑटोमैटिक—क्यों फॉर्म और फंक्शन साथ चलते हैं।</p>
+            <a href="#" class="link">Read</a>
+          </div>
+        </article>
+        <article class="card">
+          <img src="images/story3.jpg" alt="Interview setup" />
+          <div class="card-body">
+            <h4>इंटरव्यू: क्रिएटिव डायरेक्टर की सीधी बात</h4>
+            <p>ट्रेंड नहीं, टाइमलेस—ब्रांड बिल्डिंग और एस्थेटिक्स पर विचार।</p>
+            <a href="#" class="link">Read</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="style" class="split-section">
+      <div class="text">
+        <h3>Style</h3>
+        <p>क्लासिक सिल्हूट्स, नूट्रल पैलेट और क्वालिटी फ़ैब्रिक्स—स्टाइल जो शोर नहीं करता, पर दिखता सबको।</p>
+        <ul class="bullets">
+          <li><strong>Capsule:</strong> 10 पीसेज़ जो हर सीज़न में काम आएं</li>
+          <li><strong>Footwear:</strong> लोफर्स, चेल्सी, और सफ़ेद स्नीकर्स</li>
+          <li><strong>Accessories:</strong> बेल्ट्स, मिनिमल जूलरी, सिग्नेचर वॉच</li>
+        </ul>
+      </div>
+      <img src="images/style.jpg" alt="Capsule wardrobe" />
+    </section>
+
+    <section id="culture" class="split-section reverse">
+      <img src="images/culture.jpg" alt="Art and music scene" />
+      <div class="text">
+        <h3>Culture</h3>
+        <p>म्यूज़िक, आर्ट और लोकल सीन—जहाँ पहचान बनती है और नए विचार जन्म लेते हैं।</p>
+        <ul class="bullets">
+          <li><strong>Spotlight:</strong> इंडी म्यूज़िशियन ऑफ़ द मंथ</li>
+          <li><strong>Gallery:</strong> उभरते फ़ोटोग्राफ़र्स की सीरीज़</li>
+          <li><strong>Scene:</strong> जोधपुर के वीकेंड इवेंट्स</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="interviews" class="grid-section">
+      <h3>Interviews</h3>
+      <div class="grid">
+        <article class="card tall">
+          <img src="images/interview1.jpg" alt="Creator portrait" />
+          <div class="card-body">
+            <h4>“मूल्य बनाओ, फॉलोअर्स खुद आते हैं।”</h4>
+            <p>सोशल मीडिया, ब्रांडिंग और कंटेंट क्राफ्ट पर मास्टरक्लास बातचीत।</p>
+            <a href="#" class="link">Read</a>
+          </div>
+        </article>
+        <article class="card tall">
+          <img src="images/interview2.jpg" alt="Designer sketching" />
+          <div class="card-body">
+            <h4>डिज़ाइन जो टिका रहे—फास्ट नहीं, फ़ोकस्ड</h4>
+            <p>सस्टेनेबल फ़ैशन और लोकल क्राफ्ट की ताक़त।</p>
+            <a href="#" class="link">Read</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="subscribe" class="subscribe">
+      <h3>Newsletter</h3>
+      <p>हर हफ़्ते सबसे अच्छे स्टोरीज़ और गाइड्स—इनबॉक्स में सीधे।</p>
+      <form class="form" onsubmit="return subscribe(event)">
+        <input type="email" name="email" placeholder="आपका ईमेल" required />
+        <button type="submit">Subscribe</button>
+        <p class="note">हम स्पैम नहीं करते। कभी भी अनसब्सक्राइब करें।</p>
+      </form>
+    </section>
+
+    <section class="about">
+      <h3>About MAVERICK</h3>
+      <p>यह एक इंडिपेंडेंट लाइफस्टाइल मैगज़ीन है—स्टाइल, कल्चर और बातचीत जो प्रेरित करे। कोई भी रजिस्टर्ड ट्रेडमार्क/लोगो बिना अनुमति उपयोग न करें।</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>Contact</h4>
+        <p>जोधपुर, राजस्थान</p>
+        <p>Email: hello@maverick.mag</p>
+      </div>
+      <div>
+        <h4>Links</h4>
+        <a href="#">Advertise</a><br />
+        <a href="#">Write for us</a><br />
+        <a href="#">Privacy</a>
+      </div>
+      <div>
+        <h4>Social</h4>
+        <a href="#">Instagram</a><br />
+        <a href="#">YouTube</a><br />
+        <a href="#">X</a>
+      </div>
+    </div>
+    <p class="copyright">© 2025 MAVERICK Magazine</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
